@@ -1,0 +1,28 @@
+# Task Checklist
+
+- [x] Planning & Design
+    - [x] Create implementation plan
+- [x] Backend Development (GAS)
+    - [x] Create `code.gs`
+    - [x] Define spreadsheet structure
+    - [x] Force JST timezone
+    - [x] Force string storage for dates (Ver 7.0)
+    - [ ] **Ver 9.6 Name Mapping (GAS)** [/]
+        - [ ] Read Column B for "Display Name"
+        - [ ] Return object list `{name, displayName}`
+- [x] Frontend Development
+    - [x] Create `index.html` (HTML/CSS/JS)
+    - [x] Add Debug Info
+    - [ ] **Ver 9.6 Name Mapping (UI)** [/]
+        - [ ] Handle member object list
+        - [ ] Create `nameMap` for table rendering
+        - [ ] Show `displayName` in table
+- [x] Debugging
+    - [x] Complete system recovery (Ver 7.0)
+- [x] UI Polish & Finalization
+    - [x] Fix table column widths
+    - [x] Real-time Statistics
+    - [x] "Sparkle" Effect
+    - [x] Ver 9.4 UI Revert
+    - [x] Ver 9.5 Past Date Lock
+- [ ] Final Review & Walkthrough
